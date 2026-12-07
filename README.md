@@ -1,9 +1,7 @@
 # Braking System – 3D Modelling and Assembly Using SOLIDWORKS
-
-![View 1](view1.png)
-![View 2](view2.png)
-![View 3](view3.png)
-
+![View 1](view.1.jpeg)
+![View 2](view.2.jpeg)
+![View 3](view.3.jpeg)
 ## 1. Project Overview
 This project involves the 3D modelling and assembly of a mechanical braking system using SOLIDWORKS. The project focuses on creating individual mechanical components and organising them into a complete assembly.
 
